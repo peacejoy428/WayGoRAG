@@ -1,0 +1,7 @@
+psycopg2-binary
+sentence-transformers
+pgvector
+requests
+flask
+flask-cors
+numpy
